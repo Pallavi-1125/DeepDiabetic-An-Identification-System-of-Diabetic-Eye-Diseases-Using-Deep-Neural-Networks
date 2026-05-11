@@ -1,0 +1,2 @@
+# DeepDiabetic-An-Identification-System-of-Diabetic-Eye-Diseases-Using-Deep-Neural-Networks
+DeepDiabetic is an AI-powered diagnostic framework that utilizes Convolutional Neural Networks (CNNs) to analyze retinal fundus images. Its primary goal is to provide an efficient, scalable, and highly accurate screening tool to detect signs of eye damage caused by diabetes before they lead to permanent vision loss.
